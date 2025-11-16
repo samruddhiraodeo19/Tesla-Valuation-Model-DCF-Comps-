@@ -1,0 +1,20 @@
+TESLA (TSLA) — DCF + Comps Summary
+============================================================
+
+Beta (vs SPY 5y): 1.50
+WACC: 11.83% | Re: 12.55% | Rd(after tax): 5.33%
+Equity MV (yfinance): $0.0B | Net Debt(last FY): $0.0B
+
+DCF – Perpetuity (g=2.50%) Implied Price: $178.57
+DCF – Exit Multiple (EBIT x 18.0) Implied Price: $340.27
+
+Note: Shares outstanding were not available from SEC or market data.
+A default shares assumption of 1,000,000,000 was used to compute per-share prices.
+
+Key driver paths used:
+  Revenue growth path: [22.  18.5 15.  11.5  8. ] %
+  EBIT margin path:    [11.1 11.8 12.5 13.3 14. ] % of sales
+  CapEx/Revenue path:  [8.  7.8 7.5 7.3 7. ] % of sales
+  NWC/Revenue floor:   23.1 % of sales
+
+Files produced in ./outputs (CSVs + PNG charts + this summary).
